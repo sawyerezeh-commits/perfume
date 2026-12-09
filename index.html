@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Maison Élan — modern botanical fragrances crafted to be remembered." />
+    <title>Maison Élan — Fine Fragrance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Maison Élan home">
+          <span class="brand-mark">É</span>
+          <span>Maison Élan</span>
+        </a>
+        <div class="nav-links">
+          <a href="#collection">Collection</a>
+          <a href="#story">Our story</a>
+          <a href="#journal">Journal</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button" type="button" aria-label="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+          </button>
+          <button class="bag-button" type="button" aria-label="Shopping bag, 0 items">
+            Bag <span id="bagCount">0</span>
+          </button>
+          <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Eau de parfum · Paris</p>
+          <h1 id="hero-title">A fragrance<br />of quiet <em>power.</em></h1>
+          <p class="hero-description">A luminous composition of iris, cedarwood and soft amber — created for presence, not perfection.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#collection">Discover No. 04 <span>→</span></a>
+            <button class="text-button" id="sampleButton" type="button">Get a sample</button>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="No. 04 perfume bottle">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="bottle-shadow"></div>
+          <div class="bottle">
+            <div class="bottle-cap"></div>
+            <div class="bottle-neck"></div>
+            <div class="bottle-glass">
+              <div class="bottle-label">
+                <span>Maison Élan</span>
+                <strong>No. 04</strong>
+                <small>Paris</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-meta" aria-label="Fragrance notes">
+          <div>
+            <span>Top</span>
+            <strong>Bergamot</strong>
+          </div>
+          <div>
+            <span>Heart</span>
+            <strong>Velvet iris</strong>
+          </div>
+          <div>
+            <span>Base</span>
+            <strong>Amber cedar</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="collection" id="collection" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The collection</p>
+            <h2 id="collection-title">Three moods.<br />One signature.</h2>
+          </div>
+          <a class="view-link" href="#">View all fragrances <span>↗</span></a>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-visual sage">
+              <span class="edition">01</span>
+              <div class="mini-bottle">
+                <div class="mini-cap"></div>
+                <div class="mini-glass"><strong>No. 01</strong><small>EAU DE PARFUM</small></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Vert Sauvage</h3>
+                <p>Fig leaf · Moss · Green tea</p>
+              </div>
+              <button class="add-button" type="button" data-product="Vert Sauvage" aria-label="Add Vert Sauvage to bag">+</button>
+            </div>
+          </article>
+
+          <article class="product-card featured">
+            <div class="product-visual sand">
+              <span class="edition">04</span>
+              <div class="mini-bottle">
+                <div class="mini-cap"></div>
+                <div class="mini-glass"><strong>No. 04</strong><small>EAU DE PARFUM</small></div>
+              </div>
+              <span class="bestseller">Bestseller</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Bois Serein</h3>
+                <p>Iris · Cedar · Soft amber</p>
+              </div>
+              <button class="add-button" type="button" data-product="Bois Serein" aria-label="Add Bois Serein to bag">+</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-visual blush">
+              <span class="edition">07</span>
+              <div class="mini-bottle">
+                <div class="mini-cap"></div>
+                <div class="mini-glass"><strong>No. 07</strong><small>EAU DE PARFUM</small></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Rose Minuit</h3>
+                <p>Damask rose · Pink pepper · Musk</p>
+              </div>
+              <button class="add-button" type="button" data-product="Rose Minuit" aria-label="Add Rose Minuit to bag">+</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="story" id="story">
+        <div class="story-image">
+          <div class="flower flower-one"></div>
+          <div class="flower flower-two"></div>
+          <div class="flower flower-three"></div>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">Our philosophy</p>
+          <h2>Made slowly,<br /><em>worn instinctively.</em></h2>
+          <p>We compose each fragrance around exceptional naturals and the quiet alchemy of modern perfumery. Bottled in small batches, designed to live beautifully on the skin.</p>
+          <a class="view-link" href="#">Enter the atelier <span>↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Added to your bag</div>
+    <script src="script.js"></script>
+  </body>
+</html>
