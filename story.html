@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Discover the story and philosophy of Maison Élan." />
+    <title>Our Story — Maison Élan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap page-nav">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="Maison Élan home"><span class="brand-mark">É</span><span>Maison Élan</span></a>
+        <div class="nav-links">
+          <a href="collection.html">Collection</a>
+          <a class="active" href="story.html">Our story</a>
+          <a href="journal.html">Journal</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button" type="button" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg></button>
+          <button class="bag-button" type="button" aria-label="Shopping bag, 0 items">Bag <span id="bagCount">0</span></button>
+          <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="story-page">
+        <div class="story-page-image" aria-hidden="true"></div>
+        <div class="story-page-copy">
+          <p class="eyebrow">Our philosophy</p>
+          <h2>Made slowly,<br /><em>worn instinctively.</em></h2>
+          <p>Maison Élan began with a simple belief: fragrance should feel personal, never obvious. We compose in small batches, pairing exceptional naturals with the quiet alchemy of modern perfumery.</p>
+          <p>Every formula is refined over time and bottled to live beautifully on the skin — intimate, evolving, and unmistakably your own.</p>
+          <a class="view-link" href="collection.html">Explore the collection <span>↗</span></a>
+        </div>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite">Added to your bag</div>
+    <script src="script.js"></script>
+  </body>
+</html>

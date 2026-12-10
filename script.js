@@ -19,13 +19,17 @@ addButtons.forEach((button) => {
   });
 });
 
-sampleButton.addEventListener("click", () => {
-  showToast("Sample request opened");
-});
+if (sampleButton) {
+  sampleButton.addEventListener("click", () => {
+    showToast("Sample request opened");
+  });
+}
 
 const menuButton = document.querySelector(".menu-button");
-menuButton.addEventListener("click", () => {
-  const expanded = menuButton.getAttribute("aria-expanded") === "true";
-  menuButton.setAttribute("aria-expanded", String(!expanded));
-  showToast(expanded ? "Menu closed" : "Menu opened");
-});
+if (menuButton) {
+  menuButton.addEventListener("click", () => {
+    const expanded = menuButton.getAttribute("aria-expanded") === "true";
+    menuButton.setAttribute("aria-expanded", String(!expanded));
+    document.querySelector(".nav-links").classList.toggle("open", !expanded);
+  });
+}
